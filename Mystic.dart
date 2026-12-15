@@ -80,9 +80,9 @@ class _MagicBallScreenState extends State<MagicBallScreen> {
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
             colors: [
-              Color(0xFFF3E5F5), // нежно-сиреневый
-              Color(0xFFE8EAF6), // светло-лавандовый
-              Color(0xFFE0F2F1), // мягкий мятно-голубой
+              Color(0xFFF3E5F5),
+              Color(0xFFE8EAF6),
+              Color(0xFFE0F2F1),
             ],
           ),
         ),
@@ -122,7 +122,6 @@ class _MagicBallScreenState extends State<MagicBallScreen> {
                   ),
                 ),
                 const SizedBox(height: 36),
-                // Сам волшебный шар с бликом и анимацией
                 GestureDetector(
                   onTap: _getPrediction,
                   onPanStart: (_) => setState(() => _isRubbing = true),
@@ -136,7 +135,6 @@ class _MagicBallScreenState extends State<MagicBallScreen> {
                     child: Stack(
                       alignment: Alignment.center,
                       children: [
-                        // Внешняя сфера шара
                         Container(
                           width: 280,
                           height: 280,
@@ -162,7 +160,6 @@ class _MagicBallScreenState extends State<MagicBallScreen> {
                             ],
                           ),
                         ),
-                        // Стеклянный блик сверху слева
                         Positioned(
                           top: 32,
                           left: 52,
@@ -183,7 +180,6 @@ class _MagicBallScreenState extends State<MagicBallScreen> {
                             ),
                           ),
                         ),
-                        // Внутреннее окошко с предсказанием
                         Container(
                           width: 190,
                           height: 190,
@@ -218,7 +214,6 @@ class _MagicBallScreenState extends State<MagicBallScreen> {
                   ),
                 ),
                 const SizedBox(height: 14),
-                // Аккуратная подставка под шар
                 Container(
                   width: 130,
                   height: 16,
@@ -254,3 +249,14 @@ class _MagicBallScreenState extends State<MagicBallScreen> {
                     padding: const EdgeInsets.symmetric(
                       horizontal: 26,
                       vertical: 14,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
